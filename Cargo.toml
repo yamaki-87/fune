@@ -1,0 +1,11 @@
+[package]
+name = "fune"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+crossterm = "0.29.0"
+netstat = "0.7.0"
+ratatui = "0.30.2"
+sysinfo = "0.39.3"
